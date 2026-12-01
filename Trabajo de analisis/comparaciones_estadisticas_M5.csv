@@ -1,0 +1,15 @@
+﻿variable,termino,n,F,p,p_ajustada_Holm,significativo_p_ajustada_menor_0_05
+altura_cm,"C(suelo_donante_pct, Sum)",429,6.281428351274679,6.853799158593395e-05,0.0006168419242734056,True
+altura_cm,"C(composta_pct, Sum)",429,73.86485493577698,2.6724010625833612e-45,3.4741213813583695e-44,True
+altura_cm,"C(tipo_composta, Sum)",429,267.1716079953621,4.2018745928853546e-71,5.882624430039497e-70,True
+altura_cm,"C(suelo_donante_pct, Sum):C(composta_pct, Sum)",429,2.3678414205354876,0.0023264974279300953,0.018611979423440762,True
+altura_cm,"C(suelo_donante_pct, Sum):C(tipo_composta, Sum)",429,1.7526964741737299,0.08536000357032754,0.5975200249922927,False
+altura_cm,"C(composta_pct, Sum):C(tipo_composta, Sum)",429,13.759627577151049,2.23484488003428e-17,2.6818138560411357e-16,True
+altura_cm,"C(suelo_donante_pct, Sum):C(composta_pct, Sum):C(tipo_composta, Sum)",429,1.0016478197587415,0.4685688830924055,1.0,False
+hojas_collar,"C(suelo_donante_pct, Sum)",429,1.735955735324377,0.14152633674121834,0.84915802044731,False
+hojas_collar,"C(composta_pct, Sum)",429,11.667520534630707,6.645009379239819e-09,6.645009379239819e-08,True
+hojas_collar,"C(tipo_composta, Sum)",429,37.534934341746784,1.7187311792064379e-15,1.8906042971270816e-14,True
+hojas_collar,"C(suelo_donante_pct, Sum):C(composta_pct, Sum)",429,1.1299511674172282,0.3252413015359534,1.0,False
+hojas_collar,"C(suelo_donante_pct, Sum):C(tipo_composta, Sum)",429,0.8799170737117332,0.5335122571635038,1.0,False
+hojas_collar,"C(composta_pct, Sum):C(tipo_composta, Sum)",429,0.6400559407896167,0.7439430211377481,1.0,False
+hojas_collar,"C(suelo_donante_pct, Sum):C(composta_pct, Sum):C(tipo_composta, Sum)",429,0.8657263041123306,0.679794141319802,1.0,False

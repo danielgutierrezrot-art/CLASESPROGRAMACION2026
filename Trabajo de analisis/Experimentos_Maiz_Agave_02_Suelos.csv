@@ -1,0 +1,8 @@
+﻿Concentración_Suelos_%,Suelo_Degradado_%,Kg_Total,Kg_Total_Redondeado,Kg_Suelo_Degradado,Kg_Suelo_Tratamiento
+0.0,100.0,8.916,10.0,10.0,0
+2.5,97.5,8.916,10.0,9.75,0.25
+5.0,95.0,8.916,10.0,9.5,0.5
+10.0,90.0,8.916,10.0,9.0,1
+20.0,80.0,8.916,10.0,8.0,2
+,,,,46.25,3.75
+,,,,,"""+0.6 kg de los controles"""
